@@ -8,4 +8,9 @@ To solve this problems, Sorting Hat will be converted into a web service. This i
 * Improve the data model (currently implemented using SQLAlchemy)
 * Define an API to access data and execute operations (using GraphQL)
 * Implement a basic client library to avoid the usage of wire protocols
-* Create a UI web interface based on Hatstall tool 
+* Create a UI web interface based on Hatstall tool
+
+## Tasks
+
+- Replace SQLAlchemy ORM by Django ORM (https://github.com/chaoss/grimoirelab-sortinghat/issues/166)
+- Implement basic search API using GraphQL (https://github.com/chaoss/grimoirelab-sortinghat/issues/167)
