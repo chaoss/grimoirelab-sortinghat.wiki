@@ -12,8 +12,10 @@ To solve this problems, Sorting Hat will be converted into a web service. This i
 
 ## Tasks
 
-- Replace SQLAlchemy ORM by Django ORM (https://github.com/chaoss/grimoirelab-sortinghat/issues/166)
-- Implement basic search API using GraphQL (https://github.com/chaoss/grimoirelab-sortinghat/issues/167)
+- [x] Replace SQLAlchemy ORM by Django ORM (https://github.com/chaoss/grimoirelab-sortinghat/issues/166)
+- [x] Implement basic search API using GraphQL (https://github.com/chaoss/grimoirelab-sortinghat/issues/167)
+- [ ] Implement GraphQL mutations to add/remove organizations and domains (https://github.com/chaoss/grimoirelab-sortinghat/issues/173)
+- [ ] Redefine Organizations command line client (https://github.com/chaoss/grimoirelab-sortinghat/issues/174
 
 ## Unscheduled tasks
 
