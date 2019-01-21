@@ -14,8 +14,13 @@ To solve this problems, Sorting Hat will be converted into a web service. This i
 
 - [x] Replace SQLAlchemy ORM by Django ORM (https://github.com/chaoss/grimoirelab-sortinghat/issues/166)
 - [x] Implement basic search API using GraphQL (https://github.com/chaoss/grimoirelab-sortinghat/issues/167)
-- [ ] Implement GraphQL mutations to add/remove organizations and domains (https://github.com/chaoss/grimoirelab-sortinghat/issues/173)
-- [ ] Redefine Organizations command line client (https://github.com/chaoss/grimoirelab-sortinghat/issues/174
+- [x] Implement GraphQL mutations to add/remove organizations and domains (https://github.com/chaoss/grimoirelab-sortinghat/issues/173)
+- [] Redefine Organizations command line client (https://github.com/chaoss/grimoirelab-sortinghat/issues/174
+- [] Implement GraphQL mutations to add/remove identities (https://github.com/chaoss/grimoirelab-sortinghat/issues/178 and https://github.com/chaoss/grimoirelab-sortinghat/issues/179)
+- [] Implement GraphQL mutation to edit a profile identity (https://github.com/chaoss/grimoirelab-sortinghat/issues/184)
+- [] Implement GraphQL mutations to enrol/withdraw identities (https://github.com/chaoss/grimoirelab-sortinghat/issues/185 and https://github.com/chaoss/grimoirelab-sortinghat/issues/186)
+- [] Implement GraphQL mutation to move identities (https://github.com/chaoss/grimoirelab-sortinghat/issues/187)
+- [] Implement GraphQL mutation to merge identities (https://github.com/chaoss/grimoirelab-sortinghat/issues/188)
 
 ## Unscheduled tasks
 
