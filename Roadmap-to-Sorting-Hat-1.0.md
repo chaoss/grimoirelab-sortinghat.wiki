@@ -24,11 +24,8 @@ To solve this problems, Sorting Hat will be converted into a web service. This i
 
 ## Unscheduled tasks
 
-- CRUD operations for organizations and domains
-- CRUD operations for identities (add, remove)
 - Log command
 - Show command
-- Basic client API methods (add, remove)
 - SortingHat command line client supporting basic operations (add, rm, orgs, show)
 - First UI
 - Remaining commands
