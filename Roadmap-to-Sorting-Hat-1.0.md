@@ -21,6 +21,7 @@ To solve this problems, Sorting Hat will be converted into a web service. This i
 - [x] Implement GraphQL mutations to enrol/withdraw identities (https://github.com/chaoss/grimoirelab-sortinghat/issues/185 and https://github.com/chaoss/grimoirelab-sortinghat/issues/186)
 - [x] Implement GraphQL mutation to move identities (https://github.com/chaoss/grimoirelab-sortinghat/issues/187)
 - [x] Implement GraphQL mutation to merge identities (https://github.com/chaoss/grimoirelab-sortinghat/issues/188)
+- [] History of changes (https://github.com/chaoss/grimoirelab-sortinghat/issues/145)
 
 ## Unscheduled tasks
 
