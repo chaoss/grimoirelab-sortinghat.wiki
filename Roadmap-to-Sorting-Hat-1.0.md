@@ -12,7 +12,7 @@ To solve this problems, Sorting Hat will be converted into a web service. This i
 
 ## Tasks
 
-- [ ] History of changes (https://github.com/chaoss/grimoirelab-sortinghat/issues/145)
+- [x] History of changes (https://github.com/chaoss/grimoirelab-sortinghat/issues/145)
 - [ ] Redefine Organizations command line client (https://github.com/chaoss/grimoirelab-sortinghat/issues/174
 
 - [x] Replace SQLAlchemy ORM by Django ORM (https://github.com/chaoss/grimoirelab-sortinghat/issues/166)
