@@ -1,6 +1,6 @@
 # Roadmap 1.0
 
-Sorting Hat was been used as a command line tool but also as a library. Despite this usage, Sorting Hat was not conceived for the simultaneous access of multiple actors to its data. This causes many problems and and produces complex workflows to operate it.
+Sorting Hat was been used as a command line tool but also as a library. Despite this usage, Sorting Hat was not conceived for the simultaneous access of multiple actors to its data. This causes many problems and produces complex workflows to operate it.
 
 To solve this problems, Sorting Hat will be converted into a web service. This implies many changes in the project. This is a summary of these changes:
 
