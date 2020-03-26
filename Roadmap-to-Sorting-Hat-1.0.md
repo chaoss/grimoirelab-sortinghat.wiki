@@ -20,7 +20,7 @@ To solve these problems, Sorting Hat will be converted into a web service. This 
 - [ ] Redefine profile command (https://github.com/chaoss/grimoirelab-sortinghat/issues/261)
 - [ ] Redefine merge command (https://github.com/chaoss/grimoirelab-sortinghat/issues/262)
 
-## Compleated tasks (Service implementation)
+## Completed tasks (Service implementation)
 
 - [x] History of changes (https://github.com/chaoss/grimoirelab-sortinghat/issues/145)
 - [x] Replace SQLAlchemy ORM by Django ORM (https://github.com/chaoss/grimoirelab-sortinghat/issues/166)
