@@ -11,10 +11,18 @@ To solve these problems, Sorting Hat will be converted into a web service. This 
 * Create a UI web interface based on Hatstall tool
 
 ## Tasks
+- [ ] Redefine Organizations command line client (https://github.com/chaoss/grimoirelab-sortinghat/issues/174)
+- [ ] Redefine add command (https://github.com/chaoss/grimoirelab-sortinghat/issues/256)
+- [ ] Redefine rm command (https://github.com/chaoss/grimoirelab-sortinghat/issues/257)
+- [ ] Redefine mv command (https://github.com/chaoss/grimoirelab-sortinghat/issues/258)
+- [ ] Redefine enroll command (https://github.com/chaoss/grimoirelab-sortinghat/issues/259)
+- [ ] Redefine withdraw command (https://github.com/chaoss/grimoirelab-sortinghat/issues/260)
+- [ ] Redefine profile command (https://github.com/chaoss/grimoirelab-sortinghat/issues/261)
+- [ ] Redefine merge command (https://github.com/chaoss/grimoirelab-sortinghat/issues/262)
+
+## Compleated tasks (Service implementation)
 
 - [x] History of changes (https://github.com/chaoss/grimoirelab-sortinghat/issues/145)
-- [ ] Redefine Organizations command line client (https://github.com/chaoss/grimoirelab-sortinghat/issues/174
-
 - [x] Replace SQLAlchemy ORM by Django ORM (https://github.com/chaoss/grimoirelab-sortinghat/issues/166)
 - [x] Implement basic search API using GraphQL (https://github.com/chaoss/grimoirelab-sortinghat/issues/167)
 - [x] Implement GraphQL mutations to add/remove organizations and domains (https://github.com/chaoss/grimoirelab-sortinghat/issues/173)
@@ -28,7 +36,6 @@ To solve these problems, Sorting Hat will be converted into a web service. This 
 
 - Log command
 - Show command
-- SortingHat command line client supporting basic operations (add, rm, orgs, show)
 - First UI
 - Remaining commands
 - Sync command
