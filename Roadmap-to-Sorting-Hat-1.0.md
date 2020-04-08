@@ -19,10 +19,10 @@ To solve these problems, Sorting Hat will be converted into a web service. This 
 - [X] Redefine withdraw command (https://github.com/chaoss/grimoirelab-sortinghat/issues/260)
 - [X] Redefine profile command (https://github.com/chaoss/grimoirelab-sortinghat/issues/261)
 - [X] Redefine merge command (https://github.com/chaoss/grimoirelab-sortinghat/issues/262)
-- [ ] Redefine show command (https://github.com/chaoss/grimoirelab-sortinghat/issues/276)
-- [ ] Add command to lock/unlock identities (https://github.com/chaoss/grimoirelab-sortinghat/issues/274)
-- [ ] Add command to split unique identities (https://github.com/chaoss/grimoirelab-sortinghat/issues/275)
-- [ ] Redefine client configuration (https://github.com/chaoss/grimoirelab-sortinghat/issues/281)
+- [X] Redefine show command (https://github.com/chaoss/grimoirelab-sortinghat/issues/276)
+- [X] Add command to lock/unlock identities (https://github.com/chaoss/grimoirelab-sortinghat/issues/274)
+- [X] Add command to split unique identities (https://github.com/chaoss/grimoirelab-sortinghat/issues/275)
+- [X] Redefine client configuration (https://github.com/chaoss/grimoirelab-sortinghat/issues/281)
 
 ## Completed tasks (Service implementation)
 
