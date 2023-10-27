@@ -47,5 +47,5 @@ To solve these problems, Sorting Hat will be converted into a web service. This 
 - First UI **[done]**
 - Remaining commands **[done]**
 - Sync command **[sync done with other datasources]**
-- UI improvements **[done]*+
+- UI improvements **[done]**
 - Release **[done]**
