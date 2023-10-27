@@ -1,4 +1,4 @@
-# Roadmap 1.0
+# Roadmap
 
 Sorting Hat was been used as a command line tool but also as a library. Despite this usage, Sorting Hat was not conceived for the simultaneous access of multiple actors to its data. This causes many problems and produces complex workflows to operate it.
 
