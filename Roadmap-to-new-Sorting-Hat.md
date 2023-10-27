@@ -43,9 +43,9 @@ To solve these problems, Sorting Hat will be converted into a web service. This 
 
 ## Unscheduled tasks
 
-- Log command
-- First UI
-- Remaining commands
-- Sync command
-- UI improvements
-- Release
+- Log command **[not supported]**
+- First UI **[done]**
+- Remaining commands **[done]**
+- Sync command **[sync done with other datasources]**
+- UI improvements **[done]*+
+- Release **[done]**
