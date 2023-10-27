@@ -8,11 +8,11 @@ To solve these problems, Sorting Hat will be converted into a web service. This 
 * Improve the data model (currently implemented using SQLAlchemy) **[done]**
 * Define an API to access data and execute operations (using GraphQL) **[mostly done]**
 * Implement a basic client library to avoid the usage of wire protocols **[done]**
-* Create a UI web interface based on Hatstall tool
+* Create a UI web interface based on Hatstall tool **[done]**
 
 ## Tasks
 
-- [ ] Automatic affiliation support (https://github.com/chaoss/grimoirelab-sortinghat/issues/292)
+- [x] Automatic affiliation support (https://github.com/chaoss/grimoirelab-sortinghat/issues/292)
 
 ## Completed tasks
 
